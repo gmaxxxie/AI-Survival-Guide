@@ -75,9 +75,22 @@
 - 第十五章：职场软技能
 - 第十六章：全书总结——从毕业到就业（创业），一张完整的地图
 
+## English Edition
+
+*AI Survival Guide for STEM Graduates* — the English edition of the STEM volume, translated and adapted from the December 2026 revised Chinese edition.
+
+- Author: maxxie wei
+- Edition: December 2026 (19 chapters, about 58,000 words)
+- Readers: STEM graduates navigating employment or entrepreneurship in the AI era
+
+Read:
+
+- Read online: [AI-Survival-Guide-STEM-English.md](AI-Survival-Guide-STEM-English.md)
+- Download EPUB: [AI-Survival-Guide-STEM-English.epub](AI-Survival-Guide-STEM-English.epub)
+
 ## 许可
 
-本书（理工科版与文科版）以[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)发布：欢迎免费分享与转载，改编请注明出处、不得用于商业目的、并以相同许可共享。
+本书（理工科版、文科版与英文版）以[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)发布：欢迎免费分享与转载，改编请注明出处、不得用于商业目的、并以相同许可共享。
 
 ## 说明
 
