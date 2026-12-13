@@ -5138,7 +5138,6 @@ That is when AI becomes your winning hand.
 
 ---
 
-*This book ends here.*
 
 *From the structural gap between university AI courses and what companies need, to job hunting, starting work, and growing — every step of this road requires you to plan actively and act actively.*
 
@@ -5667,7 +5666,7 @@ Embed AI capability into traditional testing instruments, turning them from devi
 
 ### Judgment Framework: Which Track Fits Your Major
 
-When I judge whether a direction is worth doing, I usually ask myself four questions — not walking through them in order, but asking them again and again until the answers grow clearer:
+When I judge whether a direction is worth doing, I keep returning to the same questions again and again, until the answers grow clearer.
 
 ---
 
@@ -6334,7 +6333,7 @@ This book is that map.
 
 ## Review: The Complete Path This Book Covers
 
-### Part One: Employment — Six Stages from Preparation to Growth
+### Part One: Employment — Three Stages from Preparation to Growth
 
 ```
 Stage one: Preparation (Chapters 1–6)
